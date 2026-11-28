@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-11-28T16:57:42.196938Z
+K 7
+svn:log
+V 142
+ProcessPackets can disconnect a socket, so check connection after it (right before UpdatePollSet is probably best, since that's the consumer).
+END
