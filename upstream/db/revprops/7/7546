@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-11-29T04:47:35.838718Z
+K 7
+svn:log
+V 109
+Improve Spawn API options. Fix minor bug where CopyFileBytes could report success even when the disk is full.
+END

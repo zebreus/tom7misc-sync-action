@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-11-29T02:13:54.141503Z
+K 7
+svn:log
+V 137
+Add deduction guides so that you can use Span to convert const char * or std::string to std::span<const std::string_view> too. Add tests.
+END
