@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-11-30T03:17:02.654133Z
+K 7
+svn:log
+V 134
+Ignore session tickets that aren't the right length. Avoid bare std::system in renewal app, and renew a certificate if it is malformed
+END
