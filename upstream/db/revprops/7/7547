@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-11-29T21:31:34.939864Z
+K 7
+svn:log
+V 111
+Make RelocateFile handle more situations (e.g. symlinks, cross-filesystem) so that it behaves more like /bin/mv
+END
