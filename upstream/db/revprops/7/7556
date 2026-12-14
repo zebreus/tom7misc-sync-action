@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-12-14T16:24:29.009675Z
+K 7
+svn:log
+V 40
+Use string_view in the Database wrapper.
+END
