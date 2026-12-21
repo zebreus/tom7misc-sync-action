@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-12-20T22:52:30.625401Z
+K 7
+svn:log
+V 102
+Move mov/mov-recorder to cc-lib; they are not codec-specific and we mostly just depend on these anyway
+END
