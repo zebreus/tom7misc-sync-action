@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-12-24T02:35:08.336761Z
+K 7
+svn:log
+V 115
+Remove windows-specific build flag, and add assertion in scene to make sure we're not compiling against stock box2d
+END

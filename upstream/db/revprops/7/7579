@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-12-24T03:26:24.697292Z
+K 7
+svn:log
+V 63
+Fix some typos, including that I had the wrong prop in testdata
+END
