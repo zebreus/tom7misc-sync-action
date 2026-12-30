@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-12-30T15:30:14.256453Z
+K 7
+svn:log
+V 59
+Fix bug that could choose the wrong interval in SqrtBounds.
+END
