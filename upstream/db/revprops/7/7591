@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-12-31T16:18:51.857104Z
+K 7
+svn:log
+V 59
+Avoid @@ in raw string literals, a C++26 feature apparently
+END
