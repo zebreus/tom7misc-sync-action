@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-12-31T00:19:57.854925Z
+K 7
+svn:log
+V 99
+We can use Chinese Remainder Theorem decryption routine in signatures, which is simpler and faster.
+END
