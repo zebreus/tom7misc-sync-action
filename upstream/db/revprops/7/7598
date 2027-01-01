@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-12-31T22:18:28.898394Z
+K 7
+svn:log
+V 18
+Fix pow2 on int64.
+END

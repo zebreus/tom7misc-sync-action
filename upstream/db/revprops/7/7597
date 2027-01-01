@@ -1,0 +1,13 @@
+K 10
+svn:author
+V 4
+tom7
+K 8
+svn:date
+V 27
+2026-12-31T22:17:51.592436Z
+K 7
+svn:log
+V 91
+Remove strange old color negation in triangle drawing, which must have been debugging code?
+END
